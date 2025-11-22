@@ -1,0 +1,30 @@
+# Build folders
+/build/
+/build*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# MacOS-specific
+.DS_Store
+
+# VSCode
+.vscode/
+
+# CLion / JetBrains
+.idea/
+
+# Compiled binaries
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dylib
+
+# Logs
+*.log
